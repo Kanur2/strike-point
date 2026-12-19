@@ -283,3 +283,4 @@ func _try_shoot() -> void:
 		var headshot := randf() < 0.13 * accuracy
 		var dmg := randf_range(15.0, 23.0) * dmg_mult * (2.1 if headshot else 1.0)
 		target.take_damage(dmg, global_position, self, headshot)
+	# ------------ Comment
